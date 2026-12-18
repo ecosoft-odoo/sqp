@@ -196,14 +196,14 @@
 			<band height="14">
 				<printWhenExpression><![CDATA[$F{Header_Message-header_msg}.toString() != ""]]></printWhenExpression>
 				<textField isStretchWithOverflow="true">
-					<reportElement style="table" stretchType="RelativeToTallestObject" x="40" y="-1" width="255" height="15"/>
+					<reportElement style="table" stretchType="RelativeToTallestObject" x="40" y="-1" width="253" height="15"/>
 					<textElement markup="html">
 						<font fontName="Monospaced" size="8" pdfFontName="Garuda.ttf" pdfEncoding="Identity-H"/>
 					</textElement>
 					<textFieldExpression class="java.lang.String"><![CDATA[$F{Header_Message-header_msg}]]></textFieldExpression>
 				</textField>
 				<textField pattern="#,##0.00;-#,##0.00" isBlankWhenNull="true">
-					<reportElement style="table_TD" stretchType="RelativeToTallestObject" mode="Transparent" x="335" y="-1" width="55" height="15"/>
+					<reportElement style="table_TD" stretchType="RelativeToTallestObject" mode="Transparent" x="343" y="-1" width="40" height="15"/>
 					<textElement textAlignment="Center" verticalAlignment="Middle" lineSpacing="Single">
 						<font fontName="Monospaced" size="9" pdfFontName="Garuda.ttf" pdfEncoding="Identity-H"/>
 					</textElement>
@@ -223,7 +223,7 @@
 					</textElement>
 				</textField>
 				<textField pattern="#,##0.00;-#,##0.00" isBlankWhenNull="true">
-					<reportElement style="table_TD" stretchType="RelativeToTallestObject" mode="Transparent" x="390" y="0" width="66" height="14"/>
+					<reportElement style="table_TD" stretchType="RelativeToTallestObject" mode="Transparent" x="383" y="0" width="73" height="14"/>
 					<textElement textAlignment="Right" verticalAlignment="Middle" lineSpacing="Single">
 						<font fontName="Monospaced" size="9" pdfFontName="Garuda.ttf" pdfEncoding="Identity-H"/>
 					</textElement>
@@ -677,28 +677,28 @@ Effective : 06/06/18]]></text>
 				<text><![CDATA[Item]]></text>
 			</staticText>
 			<staticText>
-				<reportElement style="table" mode="Opaque" x="40" y="0" width="256" height="16"/>
+				<reportElement style="table" mode="Opaque" x="40" y="0" width="254" height="16"/>
 				<textElement textAlignment="Center" verticalAlignment="Middle" lineSpacing="Single">
 					<font fontName="Monospaced" size="9" isBold="false" pdfFontName="Garuda-Bold.ttf" pdfEncoding="Identity-H" isPdfEmbedded="false"/>
 				</textElement>
 				<text><![CDATA[Description]]></text>
 			</staticText>
 			<staticText>
-				<reportElement style="table" mode="Opaque" x="295" y="0" width="40" height="16"/>
+				<reportElement style="table" mode="Opaque" x="293" y="0" width="50" height="16"/>
 				<textElement textAlignment="Center" verticalAlignment="Middle" lineSpacing="Single">
 					<font fontName="Monospaced" size="9" isBold="false" pdfFontName="Garuda-Bold.ttf" pdfEncoding="Identity-H" isPdfEmbedded="false"/>
 				</textElement>
 				<text><![CDATA[Qty]]></text>
 			</staticText>
 			<staticText>
-				<reportElement style="table" mode="Opaque" x="335" y="0" width="55" height="16"/>
+				<reportElement style="table" mode="Opaque" x="343" y="0" width="40" height="16"/>
 				<textElement textAlignment="Center" verticalAlignment="Middle" lineSpacing="Single">
 					<font fontName="Monospaced" size="9" isBold="false" pdfFontName="Garuda-Bold.ttf" pdfEncoding="Identity-H" isPdfEmbedded="false"/>
 				</textElement>
 				<text><![CDATA[Unit]]></text>
 			</staticText>
 			<staticText>
-				<reportElement style="table" mode="Opaque" x="390" y="0" width="66" height="16" forecolor="#000000" backcolor="#FFFFFF"/>
+				<reportElement style="table" mode="Opaque" x="383" y="0" width="73" height="16" forecolor="#000000" backcolor="#FFFFFF"/>
 				<textElement textAlignment="Center" verticalAlignment="Middle" rotation="None" lineSpacing="Single" markup="none">
 					<font fontName="Monospaced" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false" pdfFontName="Garuda-Bold.ttf" pdfEncoding="Identity-H" isPdfEmbedded="false"/>
 				</textElement>
@@ -716,7 +716,7 @@ Effective : 06/06/18]]></text>
 	<detail>
 		<band height="15" splitType="Prevent">
 			<textField pattern="#,##0.00;-#,##0.00" isBlankWhenNull="true">
-				<reportElement style="table_TD" stretchType="RelativeToTallestObject" mode="Transparent" x="295" y="0" width="40" height="15"/>
+				<reportElement style="table_TD" stretchType="RelativeToTallestObject" mode="Transparent" x="293" y="0" width="50" height="15"/>
 				<textElement textAlignment="Center" verticalAlignment="Top" lineSpacing="Single">
 					<font fontName="Monospaced" size="9" pdfFontName="Garuda.ttf" pdfEncoding="Identity-H"/>
 				</textElement>
@@ -730,7 +730,7 @@ Effective : 06/06/18]]></text>
 				<textFieldExpression class="java.lang.String"><![CDATA[$V{PO_COUNT}]]></textFieldExpression>
 			</textField>
 			<textField isBlankWhenNull="true">
-				<reportElement style="table_TD" stretchType="RelativeToTallestObject" mode="Transparent" x="335" y="0" width="55" height="15"/>
+				<reportElement style="table_TD" stretchType="RelativeToTallestObject" mode="Transparent" x="343" y="0" width="40" height="15"/>
 				<textElement textAlignment="Center" verticalAlignment="Top" lineSpacing="Single">
 					<font fontName="Monospaced" size="9" pdfFontName="Garuda.ttf" pdfEncoding="Identity-H"/>
 				</textElement>
@@ -744,21 +744,21 @@ Effective : 06/06/18]]></text>
 				<textFieldExpression class="java.lang.Number"><![CDATA[$F{Subtotal_Set-price_subtotal_pset}]]></textFieldExpression>
 			</textField>
 			<textField isStretchWithOverflow="true" isBlankWhenNull="true">
-				<reportElement style="table_TD" stretchType="RelativeToTallestObject" mode="Transparent" x="40" y="0" width="255" height="15"/>
+				<reportElement style="table_TD" stretchType="RelativeToTallestObject" mode="Transparent" x="40" y="0" width="253" height="15"/>
 				<textElement verticalAlignment="Top" lineSpacing="Single">
 					<font fontName="Monospaced" size="9" pdfFontName="Garuda.ttf" pdfEncoding="Identity-H"/>
 				</textElement>
 				<textFieldExpression class="java.lang.String"><![CDATA[$F{Description-name}]]></textFieldExpression>
 			</textField>
 			<textField pattern="#,##0.00;-#,##0.00" isBlankWhenNull="true">
-				<reportElement style="table_TD" stretchType="RelativeToTallestObject" mode="Transparent" x="390" y="0" width="66" height="15"/>
+				<reportElement style="table_TD" stretchType="RelativeToTallestObject" mode="Transparent" x="383" y="0" width="73" height="15"/>
 				<textElement textAlignment="Right" verticalAlignment="Top" lineSpacing="Single">
 					<font fontName="Monospaced" size="9" pdfFontName="Garuda.ttf" pdfEncoding="Identity-H"/>
 				</textElement>
 				<textFieldExpression class="java.lang.Number"><![CDATA[$F{Unit_Price-price_unit}]]></textFieldExpression>
 			</textField>
 			<textField pattern="#,##0.00;-#,##0.00" isBlankWhenNull="true">
-				<reportElement style="table_TD" stretchType="RelativeToTallestObject" mode="Transparent" x="295" y="0" width="40" height="15"/>
+				<reportElement style="table_TD" stretchType="RelativeToTallestObject" mode="Transparent" x="293" y="0" width="50" height="15"/>
 				<textElement textAlignment="Center" verticalAlignment="Middle" lineSpacing="Single">
 					<font fontName="Monospaced" size="9" pdfFontName="Garuda.ttf" pdfEncoding="Identity-H"/>
 				</textElement>
