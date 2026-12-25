@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<openerp>
+    <data>
+        <record id="view_partner_form_dates" model="ir.ui.view">
+            <field name="name">view.partner.form.dates</field>
+            <field name="model">res.partner</field>
+            <field name="inherit_id" ref="base.view_partner_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='title']" position="after">
+                    <field name="customer_create_date"/>
+                    <field name="revise_date"/>
+                </xpath>
+            </field>
+        </record>
+        <record id="view_partner_tree_dates" model="ir.ui.view">
+            <field name="name">view.partner.tree.dates</field>
+            <field name="model">res.partner</field>
+            <field name="inherit_id" ref="base.view_partner_tree"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='email']" position="after">
+                    <field name="customer_create_date"/>
+                    <field name="revise_date"/>
+                </xpath>
+            </field>
+        </record>
+    </data>
+</openerp>
